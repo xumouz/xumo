@@ -24,7 +24,7 @@ I'm passionate about software engineering, backend development, web technologies
 I collaborate with a team to design and develop software solutions focused on simplifying business operations and creating meaningful digital experiences.
 
 - 💻 Working with Go, Java & Web Technologies
-- 🚀 Building SaaS products with my team
+- 🚀 Building SaaS products with Uzcode Team
 - ⚙️ Interested in Backend Engineering & Software Architecture
 - 🌐 Developing modern web applications
 - 📚 Always learning, experimenting, and improving
@@ -78,7 +78,7 @@ I collaborate with a team to design and develop software solutions focused on si
 
 ## 🚀 Featured Projects
 
-I'm collaborating with my team to build SaaS products that solve real-world business challenges.
+Selected work across architecture-office software, SaaS products developed with Uzcode Team, and personal Telegram bots.
 
 ### 🏛️ Asadon — Architecture Office Management Platform
 
@@ -96,7 +96,11 @@ A completed project for managing the daily operations of an architecture office,
 
 ---
 
-### 🍽️ KiPos — Restaurant Management SaaS
+### 🤝 Projects with Uzcode Team
+
+Developed collaboratively with Uzcode Team.
+
+#### 🍽️ KiPos — Restaurant Management SaaS
 
 An all-in-one SaaS platform designed to help restaurants manage and streamline their daily business operations.
 
@@ -111,7 +115,7 @@ An all-in-one SaaS platform designed to help restaurants manage and streamline t
 
 ---
 
-### 🎓 Staydy — Education Management SaaS
+#### 🎓 Staydy — Education Management SaaS
 
 An integrated SaaS platform designed to digitize and simplify the internal operations of educational centers.
 
@@ -126,13 +130,28 @@ An integrated SaaS platform designed to digitize and simplify the internal opera
 
 ---
 
+### 🤖 Personal Telegram Projects
+
+I also develop Telegram bots independently.
+
+#### 🚕 Uzbekistan Taxi Bot
+
+A Telegram bot built for taxi services across Uzbekistan.
+
+**Category:** Telegram Bot · Taxi Services · Personal Project
+
+---
+
 ## 💼 Experience
 
 ### Uzcode Team
 
 **September 2026 – Present**
 
-Collaborating with the team to develop software projects and business applications.
+Collaborating on SaaS products and business applications as part of Uzcode Team.
+
+- **KiPos:** Restaurant management, inventory, finances, and reporting.
+- **Staydy:** Education-center management, student workflows, and administrative operations.
 
 ---
 
