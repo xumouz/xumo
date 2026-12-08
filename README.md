@@ -106,6 +106,16 @@ An integrated SaaS platform designed to digitize and simplify the internal opera
 
 ---
 
+## 💼 Experience
+
+### Uzcode Team
+
+**September 2026 – Present**
+
+Collaborating with the team to develop software projects and business applications.
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
