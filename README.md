@@ -60,6 +60,22 @@ I collaborate with a team to design and develop software solutions focused on si
 
 I'm collaborating with my team to build SaaS products that solve real-world business challenges.
 
+### 🏛️ Asadon — Architecture Office Management Platform
+
+A completed project for managing the daily operations of an architecture office, available as a web platform and an Android APK.
+
+**Key Features:**
+
+- 📋 Task assignment, progress tracking, and work review
+- 🤝 Client records, project orders, and contracts
+- 💰 Financial tracking and employee earnings
+- 👥 Team roles and access permissions
+- 📚 Shared files and a project resource library
+
+**Category:** ArchitectureTech · Office Management · Web & Android
+
+---
+
 ### 🍽️ KiPos — Restaurant Management SaaS
 
 An all-in-one SaaS platform designed to help restaurants manage and streamline their daily business operations.
